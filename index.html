@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Margdarshak AI - Your Career Navigator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="chatbot.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- This line is crucial for the chart to work -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header aria-label="Primary">
+        <nav class="navbar" role="navigation" aria-label="Main">
+            <a class="logo" href="#home" aria-label="Margdarshak AI Home">
+                <i class="fas fa-compass" aria-hidden="true"></i>
+                Margdarshak AI
+            </a>
+            <ul class="menu" role="menubar">
+                <li class="menu-item has-dropdown" role="none">
+                    <button class="menu-toggle" aria-haspopup="true" aria-expanded="false" role="menuitem" aria-controls="dd-students">
+                        For Students <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <div class="dropdown" id="dd-students" role="menu" aria-label="Students">
+                        <a href="students.html" role="menuitem">Overview</a>
+                        <a href="#resources" role="menuitem">Learning Resources</a>
+                        <a href="#dashboard" role="menuitem">Job Preparation</a>
+                    </div>
+                </li>
+                <li class="menu-item has-dropdown" role="none">
+                    <button class="menu-toggle" aria-haspopup="true" aria-expanded="false" role="menuitem" aria-controls="dd-institutions">
+                        For Institutions <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <div class="dropdown" id="dd-institutions" role="menu" aria-label="Institutions">
+                        <a href="institutions.html" role="menuitem">Overview</a>
+                        <a href="#features" role="menuitem">Integration</a>
+                        <a href="#resources" role="menuitem">Faculty Tools</a>
+                    </div>
+                </li>
+                <li class="menu-item has-dropdown" role="none">
+                    <button class="menu-toggle" aria-haspopup="true" aria-expanded="false" role="menuitem" aria-controls="dd-pros">
+                        For Career Professionals <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <div class="dropdown" id="dd-pros" role="menu" aria-label="Career Professionals">
+                        <a href="professionals.html" role="menuitem">Overview</a>
+                        <a href="#dashboard" role="menuitem">Skill Development</a>
+                        <a href="#resources" role="menuitem">Networking</a>
+                    </div>
+                </li>
+                <li class="menu-item has-dropdown" role="none">
+                    <button class="menu-toggle" aria-haspopup="true" aria-expanded="false" role="menuitem" aria-controls="dd-resources">
+                        Resources <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                    <div class="dropdown" id="dd-resources" role="menu" aria-label="Resources">
+                        <a href="#resources" role="menuitem">Library</a>
+                        <a href="#resources" role="menuitem">Courses</a>
+                        <a href="#resources" role="menuitem">Tools</a>
+                    </div>
+                </li>
+            </ul>
+            <div class="nav-cta">
+                <a class="btn cta-get-started" href="#careers">Get Started</a>
+                <a class="login-link" href="login.html">Log In</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Right Sidebar Popup -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <div class="right-sidebar" id="rightSidebar">
+        <div class="sidebar-header">
+            <h3>Quick Access</h3>
+            <button class="sidebar-close" id="sidebarClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="sidebar-content">
+            <div class="sidebar-section">
+                <h4>For Educational Institutions</h4>
+                <p>Empower your students with AI-driven career guidance</p>
+                <a href="institutions.html" target="_blank" class="sidebar-link institutions-link">
+                    <i class="fas fa-university"></i>
+                    <span>Institutions</span>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+            
+            <div class="sidebar-section">
+                <h4>For Career Professionals</h4>
+                <p>Advance your career with AI-powered insights</p>
+                <a href="professionals.html" target="_blank" class="sidebar-link professionals-link">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Professionals</span>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+            
+            <div class="sidebar-section">
+                <h4>For Students & Graduates</h4>
+                <p>Discover your career path and build essential skills</p>
+                <a href="students.html" target="_blank" class="sidebar-link students-link">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Students</span>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    <span>AI-Powered Career Guidance</span>
+                </div>
+                <h1>Discover Your Perfect Career Path</h1>
+                <p>Make smart decisions with our revolutionary AI-enabled career guidance tools and expert career counselors</p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary hero-btn">
+                        <span>Get Started</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-outline hero-btn-secondary">
+                        <i class="fas fa-play"></i>
+                        <span>Watch Demo</span>
+                    </button>
+                </div>
+                <div class="hero-features">
+                    <span><i class="fas fa-chart-line"></i> Career Assessment</span>
+                    <span><i class="fas fa-user-graduate"></i> Personalized Guidance</span>
+                    <span><i class="fas fa-id-card"></i> Profile Building</span>
+                    <span><i class="fas fa-briefcase"></i> Virtual Internships</span>
+                    <span><i class="fas fa-road"></i> College Roadmap</span>
+                    <span><i class="fas fa-university"></i> Applications</span>
+                    <span><i class="fas fa-award"></i> Scholarship Hunt</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Margdarshak AI?</h2>
+                <p>Experience the future of career guidance with cutting-edge AI technology and personalized insights</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card interactive-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI-Powered Assessment</h3>
+                    <p>Advanced machine learning algorithms analyze your skills, interests, and personality to provide accurate career recommendations.</p>
+                    <div class="feature-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">95%</span>
+                            <span class="stat-label">Accuracy Rate</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">Assessment Types</span>
+                        </div>
+                    </div>
+                    <button class="feature-btn">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="feature-card interactive-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Expert Mentorship</h3>
+                    <p>Connect with industry professionals and career counselors who provide personalized guidance and real-world insights.</p>
+                    <div class="feature-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Expert Mentors</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">Support</span>
+                        </div>
+                    </div>
+                    <button class="feature-btn">
+                        <span>Connect Now</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="feature-card interactive-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Progress Tracking</h3>
+                    <p>Monitor your career development journey with detailed analytics, skill assessments, and milestone tracking.</p>
+                    <div class="feature-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">Real-time</span>
+                            <span class="stat-label">Updates</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">Detailed</span>
+                            <span class="stat-label">Reports</span>
+                        </div>
+                    </div>
+                    <button class="feature-btn">
+                        <span>Track Progress</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card" data-target="2500000">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number">0</h3>
+                        <p>Students Impacted</p>
+                    </div>
+                    <div class="stat-progress"></div>
+                </div>
+                
+                <div class="stat-card" data-target="60000">
+                    <div class="stat-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number">0</h3>
+                        <p>Educators Certified</p>
+                    </div>
+                    <div class="stat-progress"></div>
+                </div>
+                
+                <div class="stat-card" data-target="250">
+                    <div class="stat-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number">0</h3>
+                        <p>Partner Schools</p>
+                    </div>
+                    <div class="stat-progress"></div>
+                </div>
+                
+                <div class="stat-card" data-target="50">
+                    <div class="stat-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number">0</h3>
+                        <p>University Partners</p>
+                    </div>
+                    <div class="stat-progress"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Assessment Section -->
+    <section id="careers" class="assessment-section">
+        <div class="container">
+            <div class="assessment-content">
+                <div class="assessment-text">
+                    <div class="section-badge">
+                        <i class="fas fa-compass"></i>
+                        <span>Career Discovery</span>
+                    </div>
+                    <h2>Find Your Perfect Career Match</h2>
+                    <p>Our advanced AI-powered assessment system analyzes multiple factors to provide you with the most accurate career recommendations.</p>
+                    <ul class="assessment-features">
+                        <li><i class="fas fa-check-circle"></i> 9-Dimensional psychometric analysis</li>
+                        <li><i class="fas fa-check-circle"></i> Personality and interest mapping</li>
+                        <li><i class="fas fa-check-circle"></i> Skills gap identification</li>
+                        <li><i class="fas fa-check-circle"></i> Industry trend analysis</li>
+                    </ul>
+                    <div class="assessment-actions">
+                        <button class="btn btn-primary">
+                            <i class="fas fa-play"></i>
+                            <span>Start Assessment</span>
+                        </button>
+                        <button class="btn btn-outline">
+                            <i class="fas fa-eye"></i>
+                            <span>View Sample Report</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="assessment-visual">
+                    <div class="assessment-chart">
+                        <div class="chart-ring">
+                            <svg viewBox="0 0 120 120">
+                                <circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="8"/>
+                                <circle cx="60" cy="60" r="54" fill="none" stroke="white" stroke-width="8" stroke-dasharray="339.292" stroke-dashoffset="339.292" class="chart-progress"/>
+                            </svg>
+                            <div class="chart-center">
+                                <i class="fas fa-brain"></i>
+                                <span>AI Analysis</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="assessment-metrics">
+                        <div class="metric-item">
+                            <span class="metric-value">95%</span>
+                            <span class="metric-label">Accuracy</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-value">32</span>
+                            <span class="metric-label">Page Report</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="dashboard-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Your Career Dashboard</h2>
+                <p>Track your progress, view insights, and manage your career development journey</p>
+            </div>
+            <div class="dashboard-grid">
+                <div class="dashboard-card interactive-card">
+                    <div class="card-header">
+                        <h3>Career Assessment Results</h3>
+                        <div class="card-badge">Latest</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="result-summary">
+                            <div class="result-item">
+                                <span class="result-label">Top Career Match</span>
+                                <span class="result-value">Data Scientist</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Match Score</span>
+                                <span class="result-value">94%</span>
+                            </div>
+                        </div>
+                        <div class="skill-gaps">
+                            <h4>Skills to Develop</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">Machine Learning</span>
+                                <span class="skill-tag">Statistics</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="card-btn">
+                        <span>View Full Report</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="dashboard-card interactive-card">
+                    <div class="card-header">
+                        <h3>Learning Progress</h3>
+                        <div class="card-badge">Active</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="progress-chart">
+                            <div class="progress-ring">
+                                <svg viewBox="0 0 80 80">
+                                    <circle cx="40" cy="40" r="36" fill="none" stroke="#e5e7eb" stroke-width="6"/>
+                                    <circle cx="40" cy="40" r="36" fill="none" stroke="#3b82f6" stroke-width="6" stroke-dasharray="226.195" stroke-dashoffset="113.097" class="progress-circle"/>
+                                </svg>
+                                <div class="progress-center">
+                                    <span class="progress-percentage">50%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="course-list">
+                            <div class="course-item">
+                                <span class="course-name">Python Fundamentals</span>
+                                <span class="course-progress">75%</span>
+                            </div>
+                            <div class="course-item">
+                                <span class="course-name">Data Analysis</span>
+                                <span class="course-progress">45%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="card-btn">
+                        <span>Continue Learning</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="dashboard-card interactive-card">
+                    <div class="card-header">
+                        <h3>Upcoming Events</h3>
+                        <div class="card-badge">New</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="event-list">
+                            <div class="event-item">
+                                <div class="event-date">
+                                    <span class="date-day">15</span>
+                                    <span class="date-month">Dec</span>
+                                </div>
+                                <div class="event-details">
+                                    <h4>Career Fair 2024</h4>
+                                    <p>Connect with top companies</p>
+                                </div>
+                            </div>
+                            <div class="event-item">
+                                <div class="event-date">
+                                    <span class="date-day">22</span>
+                                    <span class="date-month">Dec</span>
+                                </div>
+                                <div class="event-details">
+                                    <h4>AI Workshop</h4>
+                                    <p>Learn latest AI trends</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="card-btn">
+                        <span>View All Events</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="chart-row">
+                <div class="chart-container">
+                    <h3>Aptitude Analysis</h3>
+                    <canvas id="aptitudeChart"></canvas>
+                </div>
+                <aside class="upload-panel" aria-label="Upload Documents">
+                    <h3>Quick Uploads</h3>
+                    <div class="upload-card">
+                        <h4>Resume / CV</h4>
+                        <p class="upload-meta">PDF or DOCX, max 5MB</p>
+                        <label class="upload-btn" for="resumeFile"><i class="fas fa-upload"></i> Upload Resume</label>
+                        <div class="upload-drop"><i class="fas fa-file"></i><span id="resumeStatus">No file chosen</span></div>
+                        <input id="resumeFile" type="file" accept=".pdf,.doc,.docx">
+                    </div>
+                    <div class="upload-card">
+                        <h4>High School Results</h4>
+                        <p class="upload-meta">PDF, JPG, or PNG, max 5MB</p>
+                        <label class="upload-btn" for="hsFile"><i class="fas fa-upload"></i> Upload HS Result</label>
+                        <div class="upload-drop"><i class="fas fa-file-alt"></i><span id="hsStatus">No file chosen</span></div>
+                        <input id="hsFile" type="file" accept=".pdf,.jpg,.jpeg,.png">
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="resources-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Career Resources & Tools</h2>
+                <p>Access comprehensive resources to accelerate your career growth and development</p>
+            </div>
+            <div class="resources-grid">
+                <div class="resource-card interactive-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Career Library</h3>
+                    <p>Access thousands of articles, guides, and resources covering all aspects of career development.</p>
+                    <div class="resource-meta">
+                        <span class="meta-item"><i class="fas fa-file-alt"></i> 1000+ Articles</span>
+                        <span class="meta-item"><i class="fas fa-users"></i> Expert Writers</span>
+                    </div>
+                    <button class="resource-btn">
+                        <span>Explore Library</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="resource-card interactive-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video Courses</h3>
+                    <p>Learn from industry experts through our comprehensive video course library.</p>
+                    <div class="resource-meta">
+                        <span class="meta-item"><i class="fas fa-play-circle"></i> 500+ Videos</span>
+                        <span class="meta-item"><i class="fas fa-clock"></i> 200+ Hours</span>
+                    </div>
+                    <button class="resource-btn">
+                        <span>Start Learning</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="resource-card interactive-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Career Tools</h3>
+                    <p>Professional tools for resume building, interview preparation, and career planning.</p>
+                    <div class="resource-meta">
+                        <span class="meta-item"><i class="fas fa-wrench"></i> 20+ Tools</span>
+                        <span class="meta-item"><i class="fas fa-star"></i> Free Access</span>
+                    </div>
+                    <button class="resource-btn">
+                        <span>Use Tools</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Career?</h2>
+                <p>Join thousands of students who have already discovered their perfect career path with Margdarshak AI</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-secondary cta-btn">
+                        <i class="fas fa-rocket"></i>
+                        <span>Start Your Journey</span>
+                    </button>
+                    <button class="btn btn-outline cta-btn-outline">
+                        <i class="fas fa-phone"></i>
+                        <span>Talk to Expert</span>
+                    </button>
+                </div>
+                <div class="cta-features">
+                    <div class="cta-feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>100% Free Assessment</span>
+                    </div>
+                    <div class="cta-feature">
+                        <i class="fas fa-clock"></i>
+                        <span>Results in 15 Minutes</span>
+                    </div>
+                    <div class="cta-feature">
+                        <i class="fas fa-user-check"></i>
+                        <span>Expert Consultation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Margdarshak AI</h3>
+                    <p>Your AI-powered career navigation partner, helping you discover, develop, and achieve your professional goals.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Stay updated with the latest career insights and opportunities.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Margdarshak AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+    <!-- Inline Chatbot -->
+    <style>
+    .chatbot-launcher {
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        background: #2563eb;
+        color: #fff;
+        display: grid;
+        place-items: center;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+        cursor: pointer;
+        z-index: 10000;
+        border: none;
+        font-size: 24px;
+        transition: transform 0.15s ease;
+    }
+    .chatbot-launcher:hover { transform: translateY(-2px); }
+    
+    .chatbot-panel {
+        position: fixed;
+        right: 20px;
+        bottom: 90px;
+        width: 340px;
+        max-height: 70vh;
+        background: #fff;
+        border-radius: 16px;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+        display: none;
+        overflow: hidden;
+        z-index: 10000;
+        border: 1px solid #e5e7eb;
+    }
+    
+    .chatbot-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 14px;
+        background: linear-gradient(135deg, #2563eb, #3b82f6);
+        color: #fff;
+    }
+    
+    .chatbot-title { font-weight: 700; font-size: 0.95rem; margin: 0; }
+    
+    .chatbot-close {
+        background: rgba(255,255,255,0.15);
+        border: none;
+        color: #fff;
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        cursor: pointer;
+    }
+    
+    .chatbot-messages {
+        padding: 12px;
+        height: 320px;
+        overflow-y: auto;
+        background: #f8fafc;
+    }
+    
+    .chatbot-message { display: grid; margin-bottom: 10px; }
+    .chatbot-message .bubble {
+        max-width: 85%;
+        padding: 10px 12px;
+        border-radius: 12px;
+        font-size: 0.92rem;
+        line-height: 1.35;
+    }
+    
+    .from-bot .bubble {
+        background: #e5efff;
+        color: #1e3a8a;
+        border: 1px solid #c7dbff;
+    }
+    
+    .from-user { justify-content: end; }
+    .from-user .bubble {
+        background: #dcfce7;
+        color: #065f46;
+        border: 1px solid #bbf7d0;
+    }
+    
+    .chatbot-input {
+        display: flex;
+        gap: 8px;
+        padding: 10px;
+        background: #fff;
+        border-top: 1px solid #eef2f7;
+    }
+    
+    .chatbot-input input {
+        flex: 1;
+        border: 1px solid #e5e7eb;
+        border-radius: 10px;
+        padding: 10px 12px;
+        font-size: 0.92rem;
+    }
+    
+    .chatbot-send {
+        background: #2563eb;
+        color: #fff;
+        border: none;
+        padding: 0 14px;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    
+    @media (max-width: 520px) {
+        .chatbot-panel { right: 12px; left: 12px; width: auto; }
+    }
+    </style>
+    
+    <script>
+    // Inline Chatbot with Gemini AI
+    (function() {
+        const BOT_NAME = 'Margdarshak AI Assistant';
+        const GEMINI_API_KEY = 'AIzaSyAKSWZ3F00gWUluBSlzuCXqqyh1_3_QapU';
+        const chatHistory = [];
+        
+        function createChatbot() {
+            // Launcher button
+            const launcher = document.createElement('button');
+            launcher.id = 'chatbot-launcher';
+            launcher.className = 'chatbot-launcher';
+            launcher.setAttribute('aria-label', 'Open chat');
+            launcher.innerHTML = '💬';
+            
+            // Panel
+            const panel = document.createElement('div');
+            panel.id = 'chatbot-panel';
+            panel.className = 'chatbot-panel';
+            panel.innerHTML = `
+                <div class="chatbot-header">
+                    <div class="chatbot-title">${BOT_NAME}</div>
+                    <button class="chatbot-close" aria-label="Close">×</button>
+                </div>
+                <div class="chatbot-messages" id="chatbot-messages"></div>
+                <div class="chatbot-input">
+                    <input id="chatbot-input" type="text" placeholder="Ask about programs, uploads, login..." />
+                    <button class="chatbot-send" id="chatbot-send">Send</button>
+                </div>
+            `;
+            
+            document.body.appendChild(launcher);
+            document.body.appendChild(panel);
+            
+            // Events
+            launcher.addEventListener('click', () => togglePanel(true));
+            panel.querySelector('.chatbot-close').addEventListener('click', () => togglePanel(false));
+            panel.querySelector('#chatbot-send').addEventListener('click', sendMessage);
+            panel.querySelector('#chatbot-input').addEventListener('keydown', (e) => {
+                if (e.key === 'Enter') sendMessage();
+            });
+            
+            // Greeting
+            addBotMessage(`Hi! I'm your AI-powered career assistant. I can help with career guidance, program information, and navigation. Try asking me anything about your career journey!`);
+        }
+        
+        function togglePanel(open) {
+            const panel = document.getElementById('chatbot-panel');
+            if (!panel) return;
+            panel.style.display = open ? 'block' : 'none';
+        }
+        
+        function addMessage(text, from) {
+            const container = document.getElementById('chatbot-messages');
+            if (!container) return;
+            const wrap = document.createElement('div');
+            wrap.className = `chatbot-message ${from === 'user' ? 'from-user' : 'from-bot'}`;
+            wrap.innerHTML = `<div class="bubble">${text}</div>`;
+            container.appendChild(wrap);
+            container.scrollTop = container.scrollHeight;
+        }
+        
+        function addBotMessage(text) { addMessage(text, 'bot'); }
+        
+        function sendMessage() {
+            const input = document.getElementById('chatbot-input');
+            const text = (input?.value || '').trim();
+            if (!text) return;
+            addMessage(text, 'user');
+            input.value = '';
+            chatHistory.push({ role: 'user', content: text });
+            respond(text);
+        }
+        
+        async function respond(text) {
+            const t = text.toLowerCase();
+            
+            // Try Gemini AI first for intelligent responses
+            try {
+                const aiResponse = await askGemini(text);
+                if (aiResponse) {
+                    addBotMessage(aiResponse);
+                    chatHistory.push({ role: 'assistant', content: aiResponse });
+                    return;
+                }
+            } catch (error) {
+                console.log('Gemini API error, falling back to rules:', error);
+            }
+            
+            // Fallback to smart routing based on keywords
+            if (/(upload|resume|marksheet|documents)/.test(t)) {
+                addBotMessage('You can upload your resume and marksheet on the Upload page. Opening it for you...');
+                setTimeout(() => window.location.href = 'upload.html', 800);
+                return;
+            }
+            if (/(login|sign in|sign-in)/.test(t)) {
+                addBotMessage('Sure — taking you to the Sign In page.');
+                setTimeout(() => window.location.href = 'login.html', 800);
+                return;
+            }
+            if (/(student|class|college|graduate|internship|overseas|liberal)/.test(t)) {
+                addBotMessage('Here are services tailored for students. Opening the Students page.');
+                setTimeout(() => window.location.href = 'students.html', 800);
+                return;
+            }
+            if (/(institution|school|dashboard)/.test(t)) {
+                addBotMessage('Navigating to the Institutions solutions page.');
+                setTimeout(() => window.location.href = 'institutions.html', 800);
+                return;
+            }
+            if (/(coach|professional|practice|certification)/.test(t)) {
+                addBotMessage('Opening programs for career professionals.');
+                setTimeout(() => window.location.href = 'professionals.html', 800);
+                return;
+            }
+            
+            // Generic fallback
+            addBotMessage("I'm here to help with navigation and basic questions. Ask me about uploads, login, or programs!");
+        }
+        
+        // Gemini AI Integration
+        async function askGemini(userMessage) {
+            const url = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=' + encodeURIComponent(GEMINI_API_KEY);
+            
+            const systemPrompt = `You are Margdarshak AI, a helpful career guidance assistant. Provide concise, friendly, and informative answers about career development, education, and professional growth. Keep responses under 100 words and be encouraging. If someone asks about navigation to specific pages, provide helpful guidance.`;
+            
+            const contents = [
+                { role: 'user', parts: [{ text: systemPrompt }] },
+                { role: 'user', parts: [{ text: userMessage }] }
+            ];
+            
+            try {
+                const response = await fetch(url, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ contents })
+                });
+                
+                if (!response.ok) {
+                    throw new Error('Gemini HTTP ' + response.status);
+                }
+                
+                const data = await response.json();
+                const text = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+                return text.trim();
+            } catch (error) {
+                console.error('Gemini API error:', error);
+                return null;
+            }
+        }
+        
+        // Initialize after DOM is ready
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', createChatbot);
+        } else {
+            createChatbot();
+        }
+    })();
+    </script>
+</body>
+</html>

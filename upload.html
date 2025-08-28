@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Margdarshak AI - Document Upload</title>
+    <link rel="stylesheet" href="upload-styles.css">
+    <link rel="stylesheet" href="chatbot.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background with career-related images -->
+    <div class="background-overlay"></div>
+    
+    <!-- Header -->
+    <header class="upload-header">
+        <div class="header-container">
+            <a href="index.html" class="logo" aria-label="Home">Margdarshak AI</a>
+            <div class="header-actions">
+                <select class="language-selector">
+                    <option value="en">English</option>
+                    <option value="hi">हिंदी</option>
+                    <option value="ta">தமிழ்</option>
+                </select>
+                <button class="sign-in-btn">Sign In</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="upload-main">
+        <div class="upload-container">
+            <div class="upload-content">
+                <div class="welcome-section">
+                    <h1 class="welcome-title">Welcome to Your Career Journey!</h1>
+                    <p class="welcome-subtitle">Let's analyze your documents to provide personalized career guidance</p>
+                </div>
+
+                <!-- Document Upload Section -->
+                <div class="upload-section">
+                    <h2 class="upload-title">Upload Documents for AI-Powered Career Analysis</h2>
+                    <p class="upload-subtitle">Get personalized career guidance based on your academic background and experience</p>
+                    
+                    <form class="upload-form" id="uploadForm">
+                        <div class="upload-group">
+                            <div class="upload-item">
+                                <label for="resumeUpload" class="upload-label">
+                                    <div class="upload-icon">📄</div>
+                                    <span>Resume/CV</span>
+                                    <small>PDF, DOC, DOCX (Max 5MB)</small>
+                                </label>
+                                <input 
+                                    type="file" 
+                                    id="resumeUpload" 
+                                    accept=".pdf,.doc,.docx"
+                                    class="file-input"
+                                >
+                                <div class="upload-status" id="resumeStatus"></div>
+                            </div>
+                            
+                            <div class="upload-item">
+                                <label for="marksheetUpload" class="upload-label">
+                                    <div class="upload-icon">📊</div>
+                                    <span>12th Marksheet</span>
+                                    <small>PDF, JPG, PNG (Max 5MB)</small>
+                                </label>
+                                <input 
+                                    type="file" 
+                                    id="marksheetUpload" 
+                                    accept=".pdf,.jpg,.jpeg,.png"
+                                    class="file-input"
+                                >
+                                <div class="upload-status" id="marksheetStatus"></div>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="analyze-btn" id="analyzeBtn" disabled>
+                            <span class="analyze-icon">🔍</span>
+                            Analyze & Generate Career Guidance
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Progress Section -->
+                <div class="progress-section" id="progressSection" style="display: none;">
+                    <h3 class="progress-title">Analyzing Your Documents...</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="progress-steps">
+                        <div class="step" id="step1">
+                            <span class="step-icon">📄</span>
+                            <span class="step-text">Processing Resume</span>
+                        </div>
+                        <div class="step" id="step2">
+                            <span class="step-icon">📊</span>
+                            <span class="step-text">Analyzing Marksheet</span>
+                        </div>
+                        <div class="step" id="step3">
+                            <span class="step-icon">🧠</span>
+                            <span class="step-text">AI Analysis</span>
+                        </div>
+                        <div class="step" id="step4">
+                            <span class="step-icon">🎯</span>
+                            <span class="step-text">Generating Results</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skip Option -->
+                <div class="skip-section">
+                    <p class="skip-text">Don't have documents ready?</p>
+                    <a href="index.html" class="skip-btn">Skip & Explore Careers</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="upload-footer">
+        <div class="footer-content">
+            <p>Questions? Call <a href="tel:1800-123-4567">1800-123-4567</a></p>
+            <div class="footer-links">
+                <a href="#">FAQ</a>
+                <a href="#">Help Centre</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Privacy</a>
+                <a href="#">Cookie Preferences</a>
+                <a href="#">Corporate Information</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="upload.js"></script>
+    <script src="config.js"></script>
+    <script src="chatbot.js"></script>
+</body>
+</html>
